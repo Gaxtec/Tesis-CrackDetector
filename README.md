@@ -30,3 +30,12 @@ Sistema automatizado para la detección de grietas y desgaste en neumáticos uti
 2. Inicia el servidor de la API:
    ```bash
    uvicorn main2:app --reload
+
+## Autor
+Gadiel P. - Ingeniero en sistemas computacionales
+
+## Derechos y uso
+
+© 2026 Gadiel P. Todos los derechos reservados.
+
+Este repositorio se comparte únicamente con fines demostrativos y de portafolio. No se autoriza su copia, distribución, modificación ni uso comercial sin permiso previo por escrito del autor.
